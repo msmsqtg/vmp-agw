@@ -1,0 +1,51 @@
+spring:
+  application:
+    name: vmp-agw
+  profiles:
+    active: test # 这里决定默认走哪个环境 (dev/test/prod)
+  cloud:
+    nacos:
+      # 1. 注册发现（公共部分，具体地址在 profiles 里覆盖）
+      discovery:
+        username: nacos
+        password: w8b8ks7z7 # 如果各环境密码统一就放这，不统一就下移
+        service: ${spring.application.name}
+      # 2. 配置中心（公共部分）
+      config:
+        username: nacos
+        password: w8b8ks7z7
+        file-extension: yaml
+        group: php
+        refresh-enabled: true
+
+---
+# 测试环境连接信息
+spring:
+  config:
+    activate:
+      on-profile: test
+  cloud:
+    nacos:
+      discovery:
+        server-addr: 175.178.185.225:8848
+        namespace: 66edb1b0-110e-49b3-a158-e4cb645c7a83
+      config:
+        server-addr: 175.178.185.225:8848
+        namespace: 66edb1b0-110e-49b3-a158-e4cb645c7a83
+        name: vmp-agw.yaml
+
+---
+# 生产环境连接信息
+spring:
+  config:
+    activate:
+      on-profile: prod
+  cloud:
+    nacos:
+      discovery:
+        server-addr: 172.18.167.64:8868
+        namespace: php
+      config:
+        server-addr: 172.18.167.64:8868
+        namespace: php
+        name: vmp-agw.yaml

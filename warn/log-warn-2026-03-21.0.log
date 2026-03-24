@@ -1,0 +1,69 @@
+2026-03-21 01:11:46.008 [restartedMain] WARN  c.a.cloud.nacos.client.NacosPropertySourceBuilder - Ignore the empty nacos configuration and get it based on dataId[vmp-agw.yaml.yaml] & group[php]
+2026-03-21 01:11:46.048 [restartedMain] WARN  c.a.cloud.nacos.client.NacosPropertySourceBuilder - Ignore the empty nacos configuration and get it based on dataId[vmp-agw.yaml-test.yaml] & group[php]
+2026-03-21 01:11:47.025 [restartedMain] WARN  o.s.c.l.c.LoadBalancerCacheAutoConfiguration$LoadBalancerCaffeineWarnLogger - Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2026-03-21 01:27:50.449 [boundedElastic-9] WARN  o.s.cloud.loadbalancer.core.RoundRobinLoadBalancer - No servers available for service: vmp-bms
+2026-03-21 01:27:52.530 [boundedElastic-9] WARN  o.s.cloud.loadbalancer.core.RoundRobinLoadBalancer - No servers available for service: vmp-bms
+2026-03-21 01:27:57.758 [boundedElastic-9] WARN  o.s.cloud.loadbalancer.core.RoundRobinLoadBalancer - No servers available for service: vmp-bms
+2026-03-21 01:27:58.780 [boundedElastic-9] WARN  o.s.cloud.loadbalancer.core.RoundRobinLoadBalancer - No servers available for service: vmp-bms
+2026-03-21 01:27:59.575 [boundedElastic-9] WARN  o.s.cloud.loadbalancer.core.RoundRobinLoadBalancer - No servers available for service: vmp-bms
+2026-03-21 01:27:59.988 [boundedElastic-9] WARN  o.s.cloud.loadbalancer.core.RoundRobinLoadBalancer - No servers available for service: vmp-bms
+2026-03-21 01:58:25.527 [Thread-6] WARN  com.alibaba.nacos.common.http.HttpClientBeanHolder - [HttpClientBeanHolder] Start destroying common HttpClient
+2026-03-21 01:58:25.527 [Thread-13] WARN  com.alibaba.nacos.common.notify.NotifyCenter - [NotifyCenter] Start destroying Publisher
+2026-03-21 01:58:25.527 [Thread-13] WARN  com.alibaba.nacos.common.notify.NotifyCenter - [NotifyCenter] Destruction of the end
+2026-03-21 01:58:25.527 [Thread-6] WARN  com.alibaba.nacos.common.http.HttpClientBeanHolder - [HttpClientBeanHolder] Destruction of the end
+2026-03-21 08:41:48.140 [restartedMain] WARN  c.a.cloud.nacos.client.NacosPropertySourceBuilder - Ignore the empty nacos configuration and get it based on dataId[vmp-agw.yaml.yaml] & group[php]
+2026-03-21 08:41:48.180 [restartedMain] WARN  c.a.cloud.nacos.client.NacosPropertySourceBuilder - Ignore the empty nacos configuration and get it based on dataId[vmp-agw.yaml-test.yaml] & group[php]
+2026-03-21 08:41:49.117 [restartedMain] WARN  o.s.c.l.c.LoadBalancerCacheAutoConfiguration$LoadBalancerCaffeineWarnLogger - Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2026-03-21 12:27:42.174 [Thread-13] WARN  com.alibaba.nacos.common.notify.NotifyCenter - [NotifyCenter] Start destroying Publisher
+2026-03-21 12:27:42.174 [Thread-6] WARN  com.alibaba.nacos.common.http.HttpClientBeanHolder - [HttpClientBeanHolder] Start destroying common HttpClient
+2026-03-21 12:27:42.176 [Thread-13] WARN  com.alibaba.nacos.common.notify.NotifyCenter - [NotifyCenter] Destruction of the end
+2026-03-21 12:27:42.177 [Thread-6] WARN  com.alibaba.nacos.common.http.HttpClientBeanHolder - [HttpClientBeanHolder] Destruction of the end
+2026-03-21 13:01:06.811 [restartedMain] WARN  c.a.cloud.nacos.client.NacosPropertySourceBuilder - Ignore the empty nacos configuration and get it based on dataId[vmp-agw.yaml.yaml] & group[php]
+2026-03-21 13:01:06.831 [restartedMain] WARN  c.a.cloud.nacos.client.NacosPropertySourceBuilder - Ignore the empty nacos configuration and get it based on dataId[vmp-agw.yaml-test.yaml] & group[php]
+2026-03-21 13:01:08.200 [restartedMain] WARN  o.s.c.l.c.LoadBalancerCacheAutoConfiguration$LoadBalancerCaffeineWarnLogger - Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2026-03-21 13:37:56.655 [Thread-6] WARN  com.alibaba.nacos.common.http.HttpClientBeanHolder - [HttpClientBeanHolder] Start destroying common HttpClient
+2026-03-21 13:37:56.655 [Thread-13] WARN  com.alibaba.nacos.common.notify.NotifyCenter - [NotifyCenter] Start destroying Publisher
+2026-03-21 13:37:56.655 [Thread-13] WARN  com.alibaba.nacos.common.notify.NotifyCenter - [NotifyCenter] Destruction of the end
+2026-03-21 13:37:56.656 [Thread-6] WARN  com.alibaba.nacos.common.http.HttpClientBeanHolder - [HttpClientBeanHolder] Destruction of the end
+2026-03-21 17:48:14.312 [restartedMain] WARN  c.a.cloud.nacos.client.NacosPropertySourceBuilder - Ignore the empty nacos configuration and get it based on dataId[vmp-agw.yaml.yaml] & group[php]
+2026-03-21 17:48:14.341 [restartedMain] WARN  c.a.cloud.nacos.client.NacosPropertySourceBuilder - Ignore the empty nacos configuration and get it based on dataId[vmp-agw.yaml-test.yaml] & group[php]
+2026-03-21 17:48:15.340 [restartedMain] WARN  o.s.c.l.c.LoadBalancerCacheAutoConfiguration$LoadBalancerCaffeineWarnLogger - Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2026-03-21 18:33:33.362 [boundedElastic-11] WARN  o.s.cloud.loadbalancer.core.RoundRobinLoadBalancer - No servers available for service: vmp-oms
+2026-03-21 18:38:49.079 [Thread-13] WARN  com.alibaba.nacos.common.notify.NotifyCenter - [NotifyCenter] Start destroying Publisher
+2026-03-21 18:38:49.079 [Thread-6] WARN  com.alibaba.nacos.common.http.HttpClientBeanHolder - [HttpClientBeanHolder] Start destroying common HttpClient
+2026-03-21 18:38:49.082 [Thread-13] WARN  com.alibaba.nacos.common.notify.NotifyCenter - [NotifyCenter] Destruction of the end
+2026-03-21 18:38:49.082 [Thread-6] WARN  com.alibaba.nacos.common.http.HttpClientBeanHolder - [HttpClientBeanHolder] Destruction of the end
+2026-03-21 18:56:00.123 [restartedMain] WARN  c.a.cloud.nacos.client.NacosPropertySourceBuilder - Ignore the empty nacos configuration and get it based on dataId[vmp-agw.yaml.yaml] & group[php]
+2026-03-21 18:56:00.151 [restartedMain] WARN  c.a.cloud.nacos.client.NacosPropertySourceBuilder - Ignore the empty nacos configuration and get it based on dataId[vmp-agw.yaml-test.yaml] & group[php]
+2026-03-21 18:56:01.202 [restartedMain] WARN  o.s.c.l.c.LoadBalancerCacheAutoConfiguration$LoadBalancerCaffeineWarnLogger - Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2026-03-21 19:08:01.396 [boundedElastic-5] WARN  o.s.cloud.loadbalancer.core.RoundRobinLoadBalancer - No servers available for service: vmp-bms
+2026-03-21 19:08:01.395 [boundedElastic-6] WARN  o.s.cloud.loadbalancer.core.RoundRobinLoadBalancer - No servers available for service: vmp-bms
+2026-03-21 19:08:01.396 [boundedElastic-7] WARN  o.s.cloud.loadbalancer.core.RoundRobinLoadBalancer - No servers available for service: vmp-bms
+2026-03-21 19:08:01.408 [boundedElastic-4] WARN  o.s.cloud.loadbalancer.core.RoundRobinLoadBalancer - No servers available for service: vmp-bms
+2026-03-21 19:08:03.256 [boundedElastic-4] WARN  o.s.cloud.loadbalancer.core.RoundRobinLoadBalancer - No servers available for service: vmp-bms
+2026-03-21 19:08:03.256 [boundedElastic-7] WARN  o.s.cloud.loadbalancer.core.RoundRobinLoadBalancer - No servers available for service: vmp-bms
+2026-03-21 19:08:03.260 [boundedElastic-7] WARN  o.s.cloud.loadbalancer.core.RoundRobinLoadBalancer - No servers available for service: vmp-bms
+2026-03-21 19:08:03.261 [boundedElastic-4] WARN  o.s.cloud.loadbalancer.core.RoundRobinLoadBalancer - No servers available for service: vmp-bms
+2026-03-21 19:08:05.528 [boundedElastic-5] WARN  o.s.cloud.loadbalancer.core.RoundRobinLoadBalancer - No servers available for service: vmp-bms
+2026-03-21 19:08:05.528 [boundedElastic-4] WARN  o.s.cloud.loadbalancer.core.RoundRobinLoadBalancer - No servers available for service: vmp-bms
+2026-03-21 19:08:05.528 [boundedElastic-6] WARN  o.s.cloud.loadbalancer.core.RoundRobinLoadBalancer - No servers available for service: vmp-bms
+2026-03-21 19:08:05.528 [boundedElastic-7] WARN  o.s.cloud.loadbalancer.core.RoundRobinLoadBalancer - No servers available for service: vmp-bms
+2026-03-21 19:08:16.283 [boundedElastic-5] WARN  o.s.cloud.loadbalancer.core.RoundRobinLoadBalancer - No servers available for service: vmp-bms
+2026-03-21 19:08:16.283 [boundedElastic-6] WARN  o.s.cloud.loadbalancer.core.RoundRobinLoadBalancer - No servers available for service: vmp-bms
+2026-03-21 19:08:16.296 [boundedElastic-5] WARN  o.s.cloud.loadbalancer.core.RoundRobinLoadBalancer - No servers available for service: vmp-bms
+2026-03-21 19:08:16.309 [boundedElastic-5] WARN  o.s.cloud.loadbalancer.core.RoundRobinLoadBalancer - No servers available for service: vmp-bms
+2026-03-21 19:31:27.909 [reactor-http-nio-13] WARN  reactor.netty.http.client.HttpClientConnect - [cf37fa7f-2, L:/192.168.100.19:52875 ! R:/192.168.100.19:9004] The connection observed an error
+reactor.netty.http.client.PrematureCloseException: Connection prematurely closed BEFORE response
+2026-03-21 19:35:29.907 [boundedElastic-19] WARN  o.s.cloud.loadbalancer.core.RoundRobinLoadBalancer - No servers available for service: vmp-oms
+2026-03-21 19:35:30.976 [boundedElastic-19] WARN  o.s.cloud.loadbalancer.core.RoundRobinLoadBalancer - No servers available for service: vmp-oms
+2026-03-21 19:35:31.676 [boundedElastic-19] WARN  o.s.cloud.loadbalancer.core.RoundRobinLoadBalancer - No servers available for service: vmp-oms
+2026-03-21 19:35:32.308 [boundedElastic-19] WARN  o.s.cloud.loadbalancer.core.RoundRobinLoadBalancer - No servers available for service: vmp-oms
+2026-03-21 19:35:33.068 [boundedElastic-19] WARN  o.s.cloud.loadbalancer.core.RoundRobinLoadBalancer - No servers available for service: vmp-oms
+2026-03-21 19:35:33.784 [boundedElastic-19] WARN  o.s.cloud.loadbalancer.core.RoundRobinLoadBalancer - No servers available for service: vmp-oms
+2026-03-21 19:35:34.453 [boundedElastic-19] WARN  o.s.cloud.loadbalancer.core.RoundRobinLoadBalancer - No servers available for service: vmp-oms
+2026-03-21 19:35:35.115 [boundedElastic-19] WARN  o.s.cloud.loadbalancer.core.RoundRobinLoadBalancer - No servers available for service: vmp-oms
+2026-03-21 19:35:35.747 [boundedElastic-19] WARN  o.s.cloud.loadbalancer.core.RoundRobinLoadBalancer - No servers available for service: vmp-oms
+2026-03-21 19:49:07.692 [Thread-6] WARN  com.alibaba.nacos.common.http.HttpClientBeanHolder - [HttpClientBeanHolder] Start destroying common HttpClient
+2026-03-21 19:49:07.692 [Thread-13] WARN  com.alibaba.nacos.common.notify.NotifyCenter - [NotifyCenter] Start destroying Publisher
+2026-03-21 19:49:07.694 [Thread-13] WARN  com.alibaba.nacos.common.notify.NotifyCenter - [NotifyCenter] Destruction of the end
+2026-03-21 19:49:07.695 [Thread-6] WARN  com.alibaba.nacos.common.http.HttpClientBeanHolder - [HttpClientBeanHolder] Destruction of the end

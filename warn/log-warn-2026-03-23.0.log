@@ -1,0 +1,228 @@
+2026-03-23 08:39:50.056 [restartedMain] WARN  c.a.cloud.nacos.client.NacosPropertySourceBuilder - Ignore the empty nacos configuration and get it based on dataId[vmp-agw.yaml.yaml] & group[php]
+2026-03-23 08:39:50.072 [restartedMain] WARN  c.a.cloud.nacos.client.NacosPropertySourceBuilder - Ignore the empty nacos configuration and get it based on dataId[vmp-agw.yaml-test.yaml] & group[php]
+2026-03-23 08:39:51.399 [restartedMain] WARN  o.s.c.l.c.LoadBalancerCacheAutoConfiguration$LoadBalancerCaffeineWarnLogger - Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2026-03-23 10:36:03.397 [boundedElastic-21] WARN  o.s.cloud.loadbalancer.core.RoundRobinLoadBalancer - No servers available for service: vmp-bms
+2026-03-23 10:36:09.293 [boundedElastic-21] WARN  o.s.cloud.loadbalancer.core.RoundRobinLoadBalancer - No servers available for service: vmp-bms
+2026-03-23 10:36:10.252 [boundedElastic-21] WARN  o.s.cloud.loadbalancer.core.RoundRobinLoadBalancer - No servers available for service: vmp-bms
+2026-03-23 10:36:25.275 [boundedElastic-21] WARN  o.s.cloud.loadbalancer.core.RoundRobinLoadBalancer - No servers available for service: vmp-bms
+2026-03-23 18:28:35.383 [Thread-13] WARN  com.alibaba.nacos.common.notify.NotifyCenter - [NotifyCenter] Start destroying Publisher
+2026-03-23 18:28:35.383 [Thread-6] WARN  com.alibaba.nacos.common.http.HttpClientBeanHolder - [HttpClientBeanHolder] Start destroying common HttpClient
+2026-03-23 18:28:35.383 [Thread-13] WARN  com.alibaba.nacos.common.notify.NotifyCenter - [NotifyCenter] Destruction of the end
+2026-03-23 18:28:35.384 [Thread-6] WARN  com.alibaba.nacos.common.http.HttpClientBeanHolder - [HttpClientBeanHolder] Destruction of the end
+2026-03-23 22:03:01.388 [restartedMain] WARN  c.a.cloud.nacos.client.NacosPropertySourceBuilder - Ignore the empty nacos configuration and get it based on dataId[vmp-agw.yaml.yaml] & group[php]
+2026-03-23 22:03:01.416 [restartedMain] WARN  c.a.cloud.nacos.client.NacosPropertySourceBuilder - Ignore the empty nacos configuration and get it based on dataId[vmp-agw.yaml-test.yaml] & group[php]
+2026-03-23 22:03:02.441 [restartedMain] WARN  o.s.c.l.c.LoadBalancerCacheAutoConfiguration$LoadBalancerCaffeineWarnLogger - Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2026-03-23 22:11:22.864 [Thread-13] WARN  com.alibaba.nacos.common.notify.NotifyCenter - [NotifyCenter] Start destroying Publisher
+2026-03-23 22:11:22.864 [Thread-6] WARN  com.alibaba.nacos.common.http.HttpClientBeanHolder - [HttpClientBeanHolder] Start destroying common HttpClient
+2026-03-23 22:11:22.864 [Thread-13] WARN  com.alibaba.nacos.common.notify.NotifyCenter - [NotifyCenter] Destruction of the end
+2026-03-23 22:11:22.864 [Thread-6] WARN  com.alibaba.nacos.common.http.HttpClientBeanHolder - [HttpClientBeanHolder] Destruction of the end
+2026-03-23 22:11:36.961 [restartedMain] WARN  c.a.cloud.nacos.client.NacosPropertySourceBuilder - Ignore the empty nacos configuration and get it based on dataId[vmp-agw.yaml.yaml] & group[php]
+2026-03-23 22:11:36.980 [restartedMain] WARN  c.a.cloud.nacos.client.NacosPropertySourceBuilder - Ignore the empty nacos configuration and get it based on dataId[vmp-agw.yaml-test.yaml] & group[php]
+2026-03-23 22:11:38.099 [restartedMain] WARN  o.s.c.l.c.LoadBalancerCacheAutoConfiguration$LoadBalancerCaffeineWarnLogger - Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2026-03-23 22:12:42.616 [Thread-6] WARN  com.alibaba.nacos.common.http.HttpClientBeanHolder - [HttpClientBeanHolder] Start destroying common HttpClient
+2026-03-23 22:12:42.616 [Thread-13] WARN  com.alibaba.nacos.common.notify.NotifyCenter - [NotifyCenter] Start destroying Publisher
+2026-03-23 22:12:42.616 [Thread-13] WARN  com.alibaba.nacos.common.notify.NotifyCenter - [NotifyCenter] Destruction of the end
+2026-03-23 22:12:42.616 [Thread-6] WARN  com.alibaba.nacos.common.http.HttpClientBeanHolder - [HttpClientBeanHolder] Destruction of the end
+2026-03-23 22:14:12.866 [restartedMain] WARN  c.a.cloud.nacos.client.NacosPropertySourceBuilder - Ignore the empty nacos configuration and get it based on dataId[vmp-agw.yaml.yaml] & group[php]
+2026-03-23 22:14:12.896 [restartedMain] WARN  c.a.cloud.nacos.client.NacosPropertySourceBuilder - Ignore the empty nacos configuration and get it based on dataId[vmp-agw.yaml-test.yaml] & group[php]
+2026-03-23 22:14:13.925 [restartedMain] WARN  o.s.c.l.c.LoadBalancerCacheAutoConfiguration$LoadBalancerCaffeineWarnLogger - Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2026-03-23 22:14:41.881 [reactor-http-nio-2] WARN  com.vmp.agw.filters.AuthFilter - 可选接口token解析失败: /vmp-ums/getInvitationConfig
+2026-03-23 22:15:01.264 [reactor-http-nio-3] WARN  com.vmp.agw.filters.AuthFilter - 可选接口token解析失败: /vmp-ums/getInvitationConfig
+2026-03-23 22:15:01.272 [boundedElastic-1] WARN  o.s.cloud.loadbalancer.core.RoundRobinLoadBalancer - No servers available for service: vmp-ums
+2026-03-23 22:15:04.896 [reactor-http-nio-3] WARN  com.vmp.agw.filters.AuthFilter - 可选接口token解析失败: /vmp-ums/getInvitationConfig
+2026-03-23 22:15:04.898 [boundedElastic-1] WARN  o.s.cloud.loadbalancer.core.RoundRobinLoadBalancer - No servers available for service: vmp-ums
+2026-03-23 22:15:30.468 [reactor-http-nio-3] WARN  com.vmp.agw.filters.AuthFilter - 可选接口token解析失败: /vmp-ums/getInvitationConfig
+2026-03-23 22:15:30.470 [boundedElastic-1] WARN  o.s.cloud.loadbalancer.core.RoundRobinLoadBalancer - No servers available for service: vmp-ums
+2026-03-23 22:16:04.200 [reactor-http-nio-3] WARN  com.vmp.agw.filters.AuthFilter - 可选接口token解析失败: /vmp-ums/getInvitationConfig
+2026-03-23 22:16:06.182 [boundedElastic-1] WARN  o.s.cloud.loadbalancer.core.RoundRobinLoadBalancer - No servers available for service: vmp-ums
+2026-03-23 22:16:39.150 [reactor-http-nio-4] WARN  com.vmp.agw.filters.AuthFilter - 可选接口token解析失败: /vmp-ums/getInvitationConfig
+2026-03-23 22:16:41.584 [boundedElastic-1] WARN  o.s.cloud.loadbalancer.core.RoundRobinLoadBalancer - No servers available for service: vmp-ums
+2026-03-23 22:17:18.475 [reactor-http-nio-4] WARN  com.vmp.agw.filters.AuthFilter - 可选接口token解析失败: /vmp-ums/getInvitationConfig
+2026-03-23 22:17:19.069 [boundedElastic-1] WARN  o.s.cloud.loadbalancer.core.RoundRobinLoadBalancer - No servers available for service: vmp-ums
+2026-03-23 22:17:21.124 [Thread-6] WARN  com.alibaba.nacos.common.http.HttpClientBeanHolder - [HttpClientBeanHolder] Start destroying common HttpClient
+2026-03-23 22:17:21.124 [Thread-13] WARN  com.alibaba.nacos.common.notify.NotifyCenter - [NotifyCenter] Start destroying Publisher
+2026-03-23 22:17:21.125 [Thread-13] WARN  com.alibaba.nacos.common.notify.NotifyCenter - [NotifyCenter] Destruction of the end
+2026-03-23 22:17:21.125 [Thread-6] WARN  com.alibaba.nacos.common.http.HttpClientBeanHolder - [HttpClientBeanHolder] Destruction of the end
+2026-03-23 22:19:12.359 [restartedMain] WARN  c.a.cloud.nacos.client.NacosPropertySourceBuilder - Ignore the empty nacos configuration and get it based on dataId[vmp-agw.yaml.yaml] & group[php]
+2026-03-23 22:19:12.389 [restartedMain] WARN  c.a.cloud.nacos.client.NacosPropertySourceBuilder - Ignore the empty nacos configuration and get it based on dataId[vmp-agw.yaml-test.yaml] & group[php]
+2026-03-23 22:19:13.494 [restartedMain] WARN  o.s.c.l.c.LoadBalancerCacheAutoConfiguration$LoadBalancerCaffeineWarnLogger - Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2026-03-23 22:19:33.540 [boundedElastic-1] WARN  o.s.cloud.loadbalancer.core.RoundRobinLoadBalancer - No servers available for service: vmp-ums
+2026-03-23 22:23:11.196 [Thread-6] WARN  com.alibaba.nacos.common.http.HttpClientBeanHolder - [HttpClientBeanHolder] Start destroying common HttpClient
+2026-03-23 22:23:11.196 [Thread-13] WARN  com.alibaba.nacos.common.notify.NotifyCenter - [NotifyCenter] Start destroying Publisher
+2026-03-23 22:23:11.196 [Thread-13] WARN  com.alibaba.nacos.common.notify.NotifyCenter - [NotifyCenter] Destruction of the end
+2026-03-23 22:23:11.196 [Thread-6] WARN  com.alibaba.nacos.common.http.HttpClientBeanHolder - [HttpClientBeanHolder] Destruction of the end
+2026-03-23 22:23:25.353 [restartedMain] WARN  c.a.cloud.nacos.client.NacosPropertySourceBuilder - Ignore the empty nacos configuration and get it based on dataId[vmp-agw.yaml.yaml] & group[php]
+2026-03-23 22:23:25.387 [restartedMain] WARN  c.a.cloud.nacos.client.NacosPropertySourceBuilder - Ignore the empty nacos configuration and get it based on dataId[vmp-agw.yaml-test.yaml] & group[php]
+2026-03-23 22:23:26.295 [restartedMain] WARN  o.s.c.l.c.LoadBalancerCacheAutoConfiguration$LoadBalancerCaffeineWarnLogger - Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2026-03-23 22:27:07.785 [Thread-12] WARN  com.alibaba.nacos.common.notify.NotifyCenter - [NotifyCenter] Start destroying Publisher
+2026-03-23 22:27:07.785 [Thread-6] WARN  com.alibaba.nacos.common.http.HttpClientBeanHolder - [HttpClientBeanHolder] Start destroying common HttpClient
+2026-03-23 22:27:07.785 [Thread-12] WARN  com.alibaba.nacos.common.notify.NotifyCenter - [NotifyCenter] Destruction of the end
+2026-03-23 22:27:07.785 [Thread-6] WARN  com.alibaba.nacos.common.http.HttpClientBeanHolder - [HttpClientBeanHolder] Destruction of the end
+2026-03-23 22:27:25.325 [restartedMain] WARN  c.a.cloud.nacos.client.NacosPropertySourceBuilder - Ignore the empty nacos configuration and get it based on dataId[vmp-agw.yaml.yaml] & group[php]
+2026-03-23 22:27:25.350 [restartedMain] WARN  c.a.cloud.nacos.client.NacosPropertySourceBuilder - Ignore the empty nacos configuration and get it based on dataId[vmp-agw.yaml-test.yaml] & group[php]
+2026-03-23 22:27:26.251 [restartedMain] WARN  o.s.c.l.c.LoadBalancerCacheAutoConfiguration$LoadBalancerCaffeineWarnLogger - Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2026-03-23 22:42:56.512 [reactor-http-nio-15] WARN  com.vmp.agw.filters.AuthFilter - 可选接口token解析失败: /vmp-ums/getInvitationConfig
+2026-03-23 22:43:06.895 [reactor-http-nio-15] WARN  com.vmp.agw.filters.AuthFilter - 可选接口token解析失败: /vmp-ums/getInvitationConfig
+2026-03-23 22:43:08.180 [reactor-http-nio-15] WARN  com.vmp.agw.filters.AuthFilter - 可选接口token解析失败: /vmp-ums/getInvitationConfig
+2026-03-23 22:43:09.236 [reactor-http-nio-15] WARN  com.vmp.agw.filters.AuthFilter - 可选接口token解析失败: /vmp-ums/getInvitationConfig
+2026-03-23 22:43:13.446 [reactor-http-nio-15] WARN  com.vmp.agw.filters.AuthFilter - 可选接口token解析失败: /vmp-ums/getInvitationConfig
+2026-03-23 22:43:21.057 [reactor-http-nio-15] WARN  com.vmp.agw.filters.AuthFilter - 可选接口token解析失败: /vmp-ums/getInvitationConfig
+2026-03-23 22:43:22.559 [reactor-http-nio-15] WARN  com.vmp.agw.filters.AuthFilter - 可选接口token解析失败: /vmp-ums/getInvitationConfig
+2026-03-23 22:43:24.853 [reactor-http-nio-15] WARN  com.vmp.agw.filters.AuthFilter - 可选接口token解析失败: /vmp-ums/getInvitationConfig
+2026-03-23 22:44:35.003 [reactor-http-nio-15] WARN  com.vmp.agw.filters.AuthFilter - 可选接口token解析失败: /vmp-ums/getInvitationConfig
+2026-03-23 22:51:00.438 [reactor-http-nio-2] WARN  com.vmp.agw.filters.AuthFilter - 可选接口token解析失败: /vmp-ums/getInvitationConfig
+2026-03-23 22:51:01.799 [reactor-http-nio-4] WARN  com.vmp.agw.filters.AuthFilter - 可选接口token解析失败: /vmp-ums/getInvitationConfig
+2026-03-23 22:51:02.449 [reactor-http-nio-4] WARN  com.vmp.agw.filters.AuthFilter - 可选接口token解析失败: /vmp-ums/getInvitationConfig
+2026-03-23 22:51:02.607 [reactor-http-nio-4] WARN  com.vmp.agw.filters.AuthFilter - 可选接口token解析失败: /vmp-ums/getInvitationConfig
+2026-03-23 22:51:02.786 [reactor-http-nio-4] WARN  com.vmp.agw.filters.AuthFilter - 可选接口token解析失败: /vmp-ums/getInvitationConfig
+2026-03-23 22:51:04.525 [reactor-http-nio-4] WARN  com.vmp.agw.filters.AuthFilter - 可选接口token解析失败: /vmp-ums/getInvitationConfig
+2026-03-23 22:52:16.684 [reactor-http-nio-4] WARN  com.vmp.agw.filters.AuthFilter - 可选接口token解析失败: /vmp-ums/getInvitationConfig
+2026-03-23 22:53:15.577 [reactor-http-nio-11] WARN  com.vmp.agw.filters.AuthFilter - 可选接口token解析失败: /vmp-ums/getInvitationConfig
+2026-03-23 22:54:05.435 [reactor-http-nio-13] WARN  com.vmp.agw.filters.AuthFilter - 可选接口token解析失败: /vmp-ums/getInvitationConfig
+2026-03-23 22:54:08.645 [reactor-http-nio-15] WARN  com.vmp.agw.filters.AuthFilter - 可选接口token解析失败: /vmp-ums/getInvitationConfig
+2026-03-23 22:54:09.225 [reactor-http-nio-1] WARN  com.vmp.agw.filters.AuthFilter - 可选接口token解析失败: /vmp-ums/getInvitationConfig
+2026-03-23 22:54:09.390 [reactor-http-nio-2] WARN  com.vmp.agw.filters.AuthFilter - 可选接口token解析失败: /vmp-ums/getInvitationConfig
+2026-03-23 22:54:09.565 [reactor-http-nio-3] WARN  com.vmp.agw.filters.AuthFilter - 可选接口token解析失败: /vmp-ums/getInvitationConfig
+2026-03-23 22:54:09.735 [reactor-http-nio-4] WARN  com.vmp.agw.filters.AuthFilter - 可选接口token解析失败: /vmp-ums/getInvitationConfig
+2026-03-23 22:54:09.912 [reactor-http-nio-5] WARN  com.vmp.agw.filters.AuthFilter - 可选接口token解析失败: /vmp-ums/getInvitationConfig
+2026-03-23 22:54:10.597 [reactor-http-nio-6] WARN  com.vmp.agw.filters.AuthFilter - 可选接口token解析失败: /vmp-ums/getInvitationConfig
+2026-03-23 22:54:11.031 [reactor-http-nio-7] WARN  com.vmp.agw.filters.AuthFilter - 可选接口token解析失败: /vmp-ums/getInvitationConfig
+2026-03-23 22:54:25.702 [reactor-http-nio-8] WARN  com.vmp.agw.filters.AuthFilter - 可选接口token解析失败: /vmp-ums/getInvitationConfig
+2026-03-23 22:54:26.293 [reactor-http-nio-9] WARN  com.vmp.agw.filters.AuthFilter - 可选接口token解析失败: /vmp-ums/getInvitationConfig
+2026-03-23 22:54:26.749 [reactor-http-nio-10] WARN  com.vmp.agw.filters.AuthFilter - 可选接口token解析失败: /vmp-ums/getInvitationConfig
+2026-03-23 22:54:26.998 [reactor-http-nio-11] WARN  com.vmp.agw.filters.AuthFilter - 可选接口token解析失败: /vmp-ums/getInvitationConfig
+2026-03-23 22:54:27.191 [reactor-http-nio-12] WARN  com.vmp.agw.filters.AuthFilter - 可选接口token解析失败: /vmp-ums/getInvitationConfig
+2026-03-23 22:54:27.349 [reactor-http-nio-13] WARN  com.vmp.agw.filters.AuthFilter - 可选接口token解析失败: /vmp-ums/getInvitationConfig
+2026-03-23 22:54:28.203 [reactor-http-nio-14] WARN  com.vmp.agw.filters.AuthFilter - 可选接口token解析失败: /vmp-ums/getInvitationConfig
+2026-03-23 22:54:28.398 [reactor-http-nio-15] WARN  com.vmp.agw.filters.AuthFilter - 可选接口token解析失败: /vmp-ums/getInvitationConfig
+2026-03-23 22:54:28.581 [reactor-http-nio-1] WARN  com.vmp.agw.filters.AuthFilter - 可选接口token解析失败: /vmp-ums/getInvitationConfig
+2026-03-23 22:54:28.754 [reactor-http-nio-2] WARN  com.vmp.agw.filters.AuthFilter - 可选接口token解析失败: /vmp-ums/getInvitationConfig
+2026-03-23 22:54:28.925 [reactor-http-nio-3] WARN  com.vmp.agw.filters.AuthFilter - 可选接口token解析失败: /vmp-ums/getInvitationConfig
+2026-03-23 22:54:29.113 [reactor-http-nio-4] WARN  com.vmp.agw.filters.AuthFilter - 可选接口token解析失败: /vmp-ums/getInvitationConfig
+2026-03-23 22:54:29.286 [reactor-http-nio-5] WARN  com.vmp.agw.filters.AuthFilter - 可选接口token解析失败: /vmp-ums/getInvitationConfig
+2026-03-23 22:54:29.461 [reactor-http-nio-6] WARN  com.vmp.agw.filters.AuthFilter - 可选接口token解析失败: /vmp-ums/getInvitationConfig
+2026-03-23 22:54:29.643 [reactor-http-nio-7] WARN  com.vmp.agw.filters.AuthFilter - 可选接口token解析失败: /vmp-ums/getInvitationConfig
+2026-03-23 22:54:29.820 [reactor-http-nio-8] WARN  com.vmp.agw.filters.AuthFilter - 可选接口token解析失败: /vmp-ums/getInvitationConfig
+2026-03-23 22:54:30.005 [reactor-http-nio-9] WARN  com.vmp.agw.filters.AuthFilter - 可选接口token解析失败: /vmp-ums/getInvitationConfig
+2026-03-23 22:54:30.183 [reactor-http-nio-10] WARN  com.vmp.agw.filters.AuthFilter - 可选接口token解析失败: /vmp-ums/getInvitationConfig
+2026-03-23 22:54:30.369 [reactor-http-nio-11] WARN  com.vmp.agw.filters.AuthFilter - 可选接口token解析失败: /vmp-ums/getInvitationConfig
+2026-03-23 22:54:30.502 [reactor-http-nio-12] WARN  com.vmp.agw.filters.AuthFilter - 可选接口token解析失败: /vmp-ums/getInvitationConfig
+2026-03-23 22:54:30.669 [reactor-http-nio-13] WARN  com.vmp.agw.filters.AuthFilter - 可选接口token解析失败: /vmp-ums/getInvitationConfig
+2026-03-23 22:54:30.833 [reactor-http-nio-14] WARN  com.vmp.agw.filters.AuthFilter - 可选接口token解析失败: /vmp-ums/getInvitationConfig
+2026-03-23 22:54:31.018 [reactor-http-nio-15] WARN  com.vmp.agw.filters.AuthFilter - 可选接口token解析失败: /vmp-ums/getInvitationConfig
+2026-03-23 22:54:31.183 [reactor-http-nio-1] WARN  com.vmp.agw.filters.AuthFilter - 可选接口token解析失败: /vmp-ums/getInvitationConfig
+2026-03-23 22:54:31.342 [reactor-http-nio-2] WARN  com.vmp.agw.filters.AuthFilter - 可选接口token解析失败: /vmp-ums/getInvitationConfig
+2026-03-23 22:54:31.511 [reactor-http-nio-3] WARN  com.vmp.agw.filters.AuthFilter - 可选接口token解析失败: /vmp-ums/getInvitationConfig
+2026-03-23 22:54:31.676 [reactor-http-nio-4] WARN  com.vmp.agw.filters.AuthFilter - 可选接口token解析失败: /vmp-ums/getInvitationConfig
+2026-03-23 22:54:35.659 [reactor-http-nio-9] WARN  com.vmp.agw.filters.AuthFilter - 可选接口token解析失败: /vmp-ums/getInvitationConfig
+2026-03-23 22:54:38.152 [reactor-http-nio-10] WARN  com.vmp.agw.filters.AuthFilter - 可选接口token解析失败: /vmp-ums/getInvitationConfig
+2026-03-23 22:54:53.171 [reactor-http-nio-11] WARN  com.vmp.agw.filters.AuthFilter - 可选接口token解析失败: /vmp-ums/getInvitationConfig
+2026-03-23 22:54:53.172 [boundedElastic-9] WARN  o.s.cloud.loadbalancer.core.RoundRobinLoadBalancer - No servers available for service: vmp-ums
+2026-03-23 22:54:53.708 [reactor-http-nio-11] WARN  com.vmp.agw.filters.AuthFilter - 可选接口token解析失败: /vmp-ums/getInvitationConfig
+2026-03-23 22:54:53.709 [boundedElastic-9] WARN  o.s.cloud.loadbalancer.core.RoundRobinLoadBalancer - No servers available for service: vmp-ums
+2026-03-23 22:54:53.902 [reactor-http-nio-11] WARN  com.vmp.agw.filters.AuthFilter - 可选接口token解析失败: /vmp-ums/getInvitationConfig
+2026-03-23 22:54:53.902 [boundedElastic-9] WARN  o.s.cloud.loadbalancer.core.RoundRobinLoadBalancer - No servers available for service: vmp-ums
+2026-03-23 22:54:54.079 [reactor-http-nio-11] WARN  com.vmp.agw.filters.AuthFilter - 可选接口token解析失败: /vmp-ums/getInvitationConfig
+2026-03-23 22:54:54.080 [boundedElastic-9] WARN  o.s.cloud.loadbalancer.core.RoundRobinLoadBalancer - No servers available for service: vmp-ums
+2026-03-23 22:55:05.361 [reactor-http-nio-11] WARN  com.vmp.agw.filters.AuthFilter - 可选接口token解析失败: /vmp-ums/getInvitationConfig
+2026-03-23 22:55:05.362 [boundedElastic-9] WARN  o.s.cloud.loadbalancer.core.RoundRobinLoadBalancer - No servers available for service: vmp-ums
+2026-03-23 22:55:48.542 [reactor-http-nio-11] WARN  com.vmp.agw.filters.AuthFilter - 可选接口token解析失败: /vmp-ums/getInvitationConfig
+2026-03-23 22:56:57.341 [reactor-http-nio-13] WARN  com.vmp.agw.filters.AuthFilter - 可选接口token解析失败: /vmp-ums/getInvitationConfig
+2026-03-23 22:58:06.425 [reactor-http-nio-15] WARN  com.vmp.agw.filters.AuthFilter - 可选接口token解析失败: /vmp-ums/getInvitationConfig
+2026-03-23 22:59:05.746 [reactor-http-nio-2] WARN  com.vmp.agw.filters.AuthFilter - 可选接口token解析失败: /vmp-ums/getInvitationConfig
+2026-03-23 23:00:03.434 [reactor-http-nio-4] WARN  com.vmp.agw.filters.AuthFilter - 可选接口token解析失败: /vmp-ums/getInvitationConfig
+2026-03-23 23:00:49.821 [reactor-http-nio-6] WARN  com.vmp.agw.filters.AuthFilter - 可选接口token解析失败: /vmp-ums/getInvitationConfig
+2026-03-23 23:02:38.498 [reactor-http-nio-8] WARN  com.vmp.agw.filters.AuthFilter - 可选接口token解析失败: /vmp-ums/getInvitationConfig
+2026-03-23 23:02:38.499 [boundedElastic-9] WARN  o.s.cloud.loadbalancer.core.RoundRobinLoadBalancer - No servers available for service: vmp-ums
+2026-03-23 23:02:40.026 [reactor-http-nio-8] WARN  com.vmp.agw.filters.AuthFilter - 可选接口token解析失败: /vmp-ums/getInvitationConfig
+2026-03-23 23:02:40.027 [boundedElastic-9] WARN  o.s.cloud.loadbalancer.core.RoundRobinLoadBalancer - No servers available for service: vmp-ums
+2026-03-23 23:02:40.434 [reactor-http-nio-8] WARN  com.vmp.agw.filters.AuthFilter - 可选接口token解析失败: /vmp-ums/getInvitationConfig
+2026-03-23 23:02:40.435 [boundedElastic-9] WARN  o.s.cloud.loadbalancer.core.RoundRobinLoadBalancer - No servers available for service: vmp-ums
+2026-03-23 23:02:40.609 [reactor-http-nio-8] WARN  com.vmp.agw.filters.AuthFilter - 可选接口token解析失败: /vmp-ums/getInvitationConfig
+2026-03-23 23:02:40.610 [boundedElastic-9] WARN  o.s.cloud.loadbalancer.core.RoundRobinLoadBalancer - No servers available for service: vmp-ums
+2026-03-23 23:02:40.788 [reactor-http-nio-8] WARN  com.vmp.agw.filters.AuthFilter - 可选接口token解析失败: /vmp-ums/getInvitationConfig
+2026-03-23 23:02:40.788 [boundedElastic-9] WARN  o.s.cloud.loadbalancer.core.RoundRobinLoadBalancer - No servers available for service: vmp-ums
+2026-03-23 23:02:40.957 [reactor-http-nio-8] WARN  com.vmp.agw.filters.AuthFilter - 可选接口token解析失败: /vmp-ums/getInvitationConfig
+2026-03-23 23:02:40.958 [boundedElastic-9] WARN  o.s.cloud.loadbalancer.core.RoundRobinLoadBalancer - No servers available for service: vmp-ums
+2026-03-23 23:02:41.110 [reactor-http-nio-8] WARN  com.vmp.agw.filters.AuthFilter - 可选接口token解析失败: /vmp-ums/getInvitationConfig
+2026-03-23 23:02:41.111 [boundedElastic-9] WARN  o.s.cloud.loadbalancer.core.RoundRobinLoadBalancer - No servers available for service: vmp-ums
+2026-03-23 23:02:43.450 [reactor-http-nio-8] WARN  com.vmp.agw.filters.AuthFilter - 可选接口token解析失败: /vmp-ums/getInvitationConfig
+2026-03-23 23:02:43.451 [boundedElastic-9] WARN  o.s.cloud.loadbalancer.core.RoundRobinLoadBalancer - No servers available for service: vmp-ums
+2026-03-23 23:02:44.106 [reactor-http-nio-8] WARN  com.vmp.agw.filters.AuthFilter - 可选接口token解析失败: /vmp-ums/getInvitationConfig
+2026-03-23 23:02:44.106 [boundedElastic-9] WARN  o.s.cloud.loadbalancer.core.RoundRobinLoadBalancer - No servers available for service: vmp-ums
+2026-03-23 23:02:44.710 [reactor-http-nio-8] WARN  com.vmp.agw.filters.AuthFilter - 可选接口token解析失败: /vmp-ums/getInvitationConfig
+2026-03-23 23:02:44.711 [boundedElastic-9] WARN  o.s.cloud.loadbalancer.core.RoundRobinLoadBalancer - No servers available for service: vmp-ums
+2026-03-23 23:02:44.897 [reactor-http-nio-8] WARN  com.vmp.agw.filters.AuthFilter - 可选接口token解析失败: /vmp-ums/getInvitationConfig
+2026-03-23 23:02:44.898 [boundedElastic-9] WARN  o.s.cloud.loadbalancer.core.RoundRobinLoadBalancer - No servers available for service: vmp-ums
+2026-03-23 23:02:45.278 [reactor-http-nio-8] WARN  com.vmp.agw.filters.AuthFilter - 可选接口token解析失败: /vmp-ums/getInvitationConfig
+2026-03-23 23:02:45.279 [boundedElastic-9] WARN  o.s.cloud.loadbalancer.core.RoundRobinLoadBalancer - No servers available for service: vmp-ums
+2026-03-23 23:03:04.793 [reactor-http-nio-8] WARN  com.vmp.agw.filters.AuthFilter - 可选接口token解析失败: /vmp-ums/getInvitationConfig
+2026-03-23 23:04:03.350 [reactor-http-nio-10] WARN  com.vmp.agw.filters.AuthFilter - 可选接口token解析失败: /vmp-ums/getInvitationConfig
+2026-03-23 23:08:55.163 [reactor-http-nio-14] WARN  com.vmp.agw.filters.AuthFilter - 可选接口token解析失败: /vmp-ums/getInvitationConfig
+2026-03-23 23:09:35.474 [reactor-http-nio-14] WARN  com.vmp.agw.filters.AuthFilter - 可选接口token解析失败: /vmp-ums/getInvitationConfig
+2026-03-23 23:13:10.883 [reactor-http-nio-2] WARN  com.vmp.agw.filters.AuthFilter - 可选接口token解析失败: /vmp-ums/getInvitationConfig
+2026-03-23 23:13:52.316 [reactor-http-nio-2] WARN  com.vmp.agw.filters.AuthFilter - 可选接口token解析失败: /vmp-ums/getInvitationConfig
+2026-03-23 23:14:58.131 [reactor-http-nio-2] WARN  com.vmp.agw.filters.AuthFilter - 可选接口token解析失败: /vmp-ums/getInvitationConfig
+2026-03-23 23:15:05.963 [reactor-http-nio-2] WARN  com.vmp.agw.filters.AuthFilter - 可选接口token解析失败: /vmp-ums/getInvitationConfig
+2026-03-23 23:17:49.718 [reactor-http-nio-2] WARN  com.vmp.agw.filters.AuthFilter - 可选接口token解析失败: /vmp-ums/getInvitationConfig
+2026-03-23 23:18:25.814 [reactor-http-nio-2] WARN  com.vmp.agw.filters.AuthFilter - 可选接口token解析失败: /vmp-ums/getInvitationConfig
+2026-03-23 23:24:56.234 [reactor-http-nio-13] WARN  com.vmp.agw.filters.AuthFilter - 可选接口token解析失败: /vmp-ums/getInvitationConfig
+2026-03-23 23:25:38.625 [reactor-http-nio-15] WARN  com.vmp.agw.filters.AuthFilter - 可选接口token解析失败: /vmp-ums/getInvitationConfig
+2026-03-23 23:25:38.627 [boundedElastic-14] WARN  o.s.cloud.loadbalancer.core.RoundRobinLoadBalancer - No servers available for service: vmp-ums
+2026-03-23 23:25:39.719 [reactor-http-nio-15] WARN  com.vmp.agw.filters.AuthFilter - 可选接口token解析失败: /vmp-ums/getInvitationConfig
+2026-03-23 23:25:39.720 [boundedElastic-14] WARN  o.s.cloud.loadbalancer.core.RoundRobinLoadBalancer - No servers available for service: vmp-ums
+2026-03-23 23:25:40.343 [reactor-http-nio-15] WARN  com.vmp.agw.filters.AuthFilter - 可选接口token解析失败: /vmp-ums/getInvitationConfig
+2026-03-23 23:25:40.344 [boundedElastic-14] WARN  o.s.cloud.loadbalancer.core.RoundRobinLoadBalancer - No servers available for service: vmp-ums
+2026-03-23 23:25:41.043 [reactor-http-nio-15] WARN  com.vmp.agw.filters.AuthFilter - 可选接口token解析失败: /vmp-ums/getInvitationConfig
+2026-03-23 23:25:41.043 [boundedElastic-14] WARN  o.s.cloud.loadbalancer.core.RoundRobinLoadBalancer - No servers available for service: vmp-ums
+2026-03-23 23:25:41.470 [reactor-http-nio-15] WARN  com.vmp.agw.filters.AuthFilter - 可选接口token解析失败: /vmp-ums/getInvitationConfig
+2026-03-23 23:25:41.471 [boundedElastic-14] WARN  o.s.cloud.loadbalancer.core.RoundRobinLoadBalancer - No servers available for service: vmp-ums
+2026-03-23 23:25:42.063 [reactor-http-nio-15] WARN  com.vmp.agw.filters.AuthFilter - 可选接口token解析失败: /vmp-ums/getInvitationConfig
+2026-03-23 23:25:42.499 [reactor-http-nio-2] WARN  com.vmp.agw.filters.AuthFilter - 可选接口token解析失败: /vmp-ums/getInvitationConfig
+2026-03-23 23:27:16.835 [reactor-http-nio-3] WARN  com.vmp.agw.filters.AuthFilter - 可选接口token解析失败: /vmp-ums/getInvitationConfig
+2026-03-23 23:30:32.375 [reactor-http-nio-5] WARN  com.vmp.agw.filters.AuthFilter - 可选接口token解析失败: /vmp-ums/getInvitationConfig
+2026-03-23 23:31:16.345 [reactor-http-nio-5] WARN  com.vmp.agw.filters.AuthFilter - 可选接口token解析失败: /vmp-ums/getInvitationConfig
+2026-03-23 23:31:34.798 [Thread-13] WARN  com.alibaba.nacos.common.notify.NotifyCenter - [NotifyCenter] Start destroying Publisher
+2026-03-23 23:31:34.798 [Thread-6] WARN  com.alibaba.nacos.common.http.HttpClientBeanHolder - [HttpClientBeanHolder] Start destroying common HttpClient
+2026-03-23 23:31:34.798 [Thread-13] WARN  com.alibaba.nacos.common.notify.NotifyCenter - [NotifyCenter] Destruction of the end
+2026-03-23 23:31:34.798 [Thread-6] WARN  com.alibaba.nacos.common.http.HttpClientBeanHolder - [HttpClientBeanHolder] Destruction of the end
+2026-03-23 23:31:58.768 [restartedMain] WARN  c.a.cloud.nacos.client.NacosPropertySourceBuilder - Ignore the empty nacos configuration and get it based on dataId[vmp-agw.yaml.yaml] & group[php]
+2026-03-23 23:31:58.800 [restartedMain] WARN  c.a.cloud.nacos.client.NacosPropertySourceBuilder - Ignore the empty nacos configuration and get it based on dataId[vmp-agw.yaml-test.yaml] & group[php]
+2026-03-23 23:31:59.811 [restartedMain] WARN  o.s.c.l.c.LoadBalancerCacheAutoConfiguration$LoadBalancerCaffeineWarnLogger - Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2026-03-23 23:32:38.226 [reactor-http-nio-2] WARN  com.vmp.agw.filters.AuthFilter - 可选接口token解析失败: /vmp-ums/getInvitationConfig
+2026-03-23 23:33:08.072 [reactor-http-nio-3] WARN  com.vmp.agw.filters.AuthFilter - 可选接口token解析失败: /vmp-ums/getInvitationConfig
+2026-03-23 23:33:13.451 [reactor-http-nio-4] WARN  com.vmp.agw.filters.AuthFilter - 可选接口token解析失败: /vmp-ums/getInvitationConfig
+2026-03-23 23:35:37.224 [reactor-http-nio-4] WARN  com.vmp.agw.filters.AuthFilter - 可选接口token解析失败: /vmp-ums/getInvitationConfig
+2026-03-23 23:37:20.060 [Thread-6] WARN  com.alibaba.nacos.common.http.HttpClientBeanHolder - [HttpClientBeanHolder] Start destroying common HttpClient
+2026-03-23 23:37:20.060 [Thread-13] WARN  com.alibaba.nacos.common.notify.NotifyCenter - [NotifyCenter] Start destroying Publisher
+2026-03-23 23:37:20.061 [Thread-13] WARN  com.alibaba.nacos.common.notify.NotifyCenter - [NotifyCenter] Destruction of the end
+2026-03-23 23:37:20.061 [Thread-6] WARN  com.alibaba.nacos.common.http.HttpClientBeanHolder - [HttpClientBeanHolder] Destruction of the end
+2026-03-23 23:37:52.816 [restartedMain] WARN  c.a.cloud.nacos.client.NacosPropertySourceBuilder - Ignore the empty nacos configuration and get it based on dataId[vmp-agw.yaml.yaml] & group[php]
+2026-03-23 23:37:52.836 [restartedMain] WARN  c.a.cloud.nacos.client.NacosPropertySourceBuilder - Ignore the empty nacos configuration and get it based on dataId[vmp-agw.yaml-test.yaml] & group[php]
+2026-03-23 23:37:53.827 [restartedMain] WARN  o.s.c.l.c.LoadBalancerCacheAutoConfiguration$LoadBalancerCaffeineWarnLogger - Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2026-03-23 23:38:17.175 [reactor-http-nio-5] WARN  com.vmp.agw.filters.AuthFilter - 可选接口token解析失败: /vmp-ums/getInvitationConfig
+2026-03-23 23:38:28.438 [reactor-http-nio-5] WARN  com.vmp.agw.filters.AuthFilter - 可选接口token解析失败: /vmp-ums/getInvitationConfig
+2026-03-23 23:39:12.056 [Thread-6] WARN  com.alibaba.nacos.common.http.HttpClientBeanHolder - [HttpClientBeanHolder] Start destroying common HttpClient
+2026-03-23 23:39:12.056 [Thread-12] WARN  com.alibaba.nacos.common.notify.NotifyCenter - [NotifyCenter] Start destroying Publisher
+2026-03-23 23:39:12.056 [Thread-12] WARN  com.alibaba.nacos.common.notify.NotifyCenter - [NotifyCenter] Destruction of the end
+2026-03-23 23:39:12.056 [Thread-6] WARN  com.alibaba.nacos.common.http.HttpClientBeanHolder - [HttpClientBeanHolder] Destruction of the end
+2026-03-23 23:39:25.258 [restartedMain] WARN  c.a.cloud.nacos.client.NacosPropertySourceBuilder - Ignore the empty nacos configuration and get it based on dataId[vmp-agw.yaml.yaml] & group[php]
+2026-03-23 23:39:25.283 [restartedMain] WARN  c.a.cloud.nacos.client.NacosPropertySourceBuilder - Ignore the empty nacos configuration and get it based on dataId[vmp-agw.yaml-test.yaml] & group[php]
+2026-03-23 23:39:26.309 [restartedMain] WARN  o.s.c.l.c.LoadBalancerCacheAutoConfiguration$LoadBalancerCaffeineWarnLogger - Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2026-03-23 23:39:42.690 [reactor-http-nio-2] WARN  com.vmp.agw.filters.AuthFilter - 可选接口token解析失败: /vmp-ums/getInvitationConfig
+2026-03-23 23:40:33.939 [reactor-http-nio-2] WARN  com.vmp.agw.filters.AuthFilter - 可选接口token解析失败: /vmp-ums/getInvitationConfig
+2026-03-23 23:45:46.745 [reactor-http-nio-2] WARN  com.vmp.agw.filters.AuthFilter - 可选接口token解析失败: /vmp-ums/getInvitationConfig
+2026-03-23 23:45:46.787 [Thread-13] WARN  com.alibaba.nacos.common.notify.NotifyCenter - [NotifyCenter] Start destroying Publisher
+2026-03-23 23:45:46.787 [Thread-6] WARN  com.alibaba.nacos.common.http.HttpClientBeanHolder - [HttpClientBeanHolder] Start destroying common HttpClient
+2026-03-23 23:45:46.787 [Thread-13] WARN  com.alibaba.nacos.common.notify.NotifyCenter - [NotifyCenter] Destruction of the end
+2026-03-23 23:45:46.787 [Thread-6] WARN  com.alibaba.nacos.common.http.HttpClientBeanHolder - [HttpClientBeanHolder] Destruction of the end
+2026-03-23 23:46:14.790 [restartedMain] WARN  c.a.cloud.nacos.client.NacosPropertySourceBuilder - Ignore the empty nacos configuration and get it based on dataId[vmp-agw.yaml.yaml] & group[php]
+2026-03-23 23:46:14.817 [restartedMain] WARN  c.a.cloud.nacos.client.NacosPropertySourceBuilder - Ignore the empty nacos configuration and get it based on dataId[vmp-agw.yaml-test.yaml] & group[php]
+2026-03-23 23:46:30.868 [restartedMain] WARN  o.s.c.l.c.LoadBalancerCacheAutoConfiguration$LoadBalancerCaffeineWarnLogger - Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2026-03-23 23:47:08.565 [Thread-6] WARN  com.alibaba.nacos.common.http.HttpClientBeanHolder - [HttpClientBeanHolder] Start destroying common HttpClient
+2026-03-23 23:47:08.565 [Thread-13] WARN  com.alibaba.nacos.common.notify.NotifyCenter - [NotifyCenter] Start destroying Publisher
+2026-03-23 23:47:08.565 [Thread-13] WARN  com.alibaba.nacos.common.notify.NotifyCenter - [NotifyCenter] Destruction of the end
+2026-03-23 23:47:08.565 [Thread-6] WARN  com.alibaba.nacos.common.http.HttpClientBeanHolder - [HttpClientBeanHolder] Destruction of the end
+2026-03-23 23:47:20.292 [restartedMain] WARN  c.a.cloud.nacos.client.NacosPropertySourceBuilder - Ignore the empty nacos configuration and get it based on dataId[vmp-agw.yaml.yaml] & group[php]
+2026-03-23 23:47:20.310 [restartedMain] WARN  c.a.cloud.nacos.client.NacosPropertySourceBuilder - Ignore the empty nacos configuration and get it based on dataId[vmp-agw.yaml-test.yaml] & group[php]
+2026-03-23 23:47:21.177 [restartedMain] WARN  o.s.c.l.c.LoadBalancerCacheAutoConfiguration$LoadBalancerCaffeineWarnLogger - Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.

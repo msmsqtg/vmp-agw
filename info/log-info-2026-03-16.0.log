@@ -1,0 +1,110 @@
+2026-03-16 09:41:15.554 [restartedMain] INFO  o.s.c.b.c.PropertySourceBootstrapConfiguration - Located property source: [BootstrapPropertySource@1252796856 {name='bootstrapProperties-vmp-agw.yaml-test.yaml,php', properties={}}, BootstrapPropertySource@961738834 {name='bootstrapProperties-vmp-agw.yaml.yaml,php', properties={}}, BootstrapPropertySource@404726299 {name='bootstrapProperties-vmp-agw.yaml,php', properties={spring.application.name=imp-agw, spring.redis.host=175.178.185.225, spring.redis.port=6779, spring.redis.password=37R4JW0q, spring.redis.database=2, server.port=9001, imp-bms-jwt.secret=go-admin, imp-bms-jwt.expire=6, imp-agent-jwt.secret=integral.jwt.gwtsssTsssshgei2xvd, imp-agent-jwt.expire=6, imp-ums-jwt.secret=imp.ums.jwt.gwtsssTsssshgei2xvd, imp-ums-jwt.expire=6}}]
+2026-03-16 09:41:15.567 [restartedMain] INFO  com.vmp.agw.VmpAgwApplication - The following 1 profile is active: "test"
+2026-03-16 09:41:15.859 [restartedMain] INFO  o.s.d.r.config.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2026-03-16 09:41:15.860 [restartedMain] INFO  o.s.d.r.config.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-03-16 09:41:15.870 [restartedMain] INFO  o.s.d.r.config.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 2 ms. Found 0 Redis repository interfaces.
+2026-03-16 09:41:15.931 [restartedMain] INFO  o.springframework.cloud.context.scope.GenericScope - BeanFactory id=6ad2c1c3-aa39-375b-8627-1003dc369fc6
+2026-03-16 09:41:15.957 [restartedMain] INFO  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'org.springframework.cloud.client.loadbalancer.reactive.LoadBalancerBeanPostProcessorAutoConfiguration' of type [org.springframework.cloud.client.loadbalancer.reactive.LoadBalancerBeanPostProcessorAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2026-03-16 09:41:15.958 [restartedMain] INFO  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'org.springframework.cloud.client.loadbalancer.reactive.LoadBalancerBeanPostProcessorAutoConfiguration$ReactorDeferringLoadBalancerFilterConfig' of type [org.springframework.cloud.client.loadbalancer.reactive.LoadBalancerBeanPostProcessorAutoConfiguration$ReactorDeferringLoadBalancerFilterConfig] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2026-03-16 09:41:15.958 [restartedMain] INFO  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'reactorDeferringLoadBalancerExchangeFilterFunction' of type [org.springframework.cloud.client.loadbalancer.reactive.DeferringLoadBalancerExchangeFilterFunction] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2026-03-16 09:41:16.373 [restartedMain] INFO  o.s.c.gateway.route.RouteDefinitionRouteLocator - Loaded RoutePredicateFactory [After]
+2026-03-16 09:41:16.373 [restartedMain] INFO  o.s.c.gateway.route.RouteDefinitionRouteLocator - Loaded RoutePredicateFactory [Before]
+2026-03-16 09:41:16.373 [restartedMain] INFO  o.s.c.gateway.route.RouteDefinitionRouteLocator - Loaded RoutePredicateFactory [Between]
+2026-03-16 09:41:16.373 [restartedMain] INFO  o.s.c.gateway.route.RouteDefinitionRouteLocator - Loaded RoutePredicateFactory [Cookie]
+2026-03-16 09:41:16.373 [restartedMain] INFO  o.s.c.gateway.route.RouteDefinitionRouteLocator - Loaded RoutePredicateFactory [Header]
+2026-03-16 09:41:16.373 [restartedMain] INFO  o.s.c.gateway.route.RouteDefinitionRouteLocator - Loaded RoutePredicateFactory [Host]
+2026-03-16 09:41:16.373 [restartedMain] INFO  o.s.c.gateway.route.RouteDefinitionRouteLocator - Loaded RoutePredicateFactory [Method]
+2026-03-16 09:41:16.373 [restartedMain] INFO  o.s.c.gateway.route.RouteDefinitionRouteLocator - Loaded RoutePredicateFactory [Path]
+2026-03-16 09:41:16.374 [restartedMain] INFO  o.s.c.gateway.route.RouteDefinitionRouteLocator - Loaded RoutePredicateFactory [Query]
+2026-03-16 09:41:16.374 [restartedMain] INFO  o.s.c.gateway.route.RouteDefinitionRouteLocator - Loaded RoutePredicateFactory [ReadBody]
+2026-03-16 09:41:16.374 [restartedMain] INFO  o.s.c.gateway.route.RouteDefinitionRouteLocator - Loaded RoutePredicateFactory [RemoteAddr]
+2026-03-16 09:41:16.374 [restartedMain] INFO  o.s.c.gateway.route.RouteDefinitionRouteLocator - Loaded RoutePredicateFactory [XForwardedRemoteAddr]
+2026-03-16 09:41:16.374 [restartedMain] INFO  o.s.c.gateway.route.RouteDefinitionRouteLocator - Loaded RoutePredicateFactory [Weight]
+2026-03-16 09:41:16.374 [restartedMain] INFO  o.s.c.gateway.route.RouteDefinitionRouteLocator - Loaded RoutePredicateFactory [CloudFoundryRouteService]
+2026-03-16 09:41:16.462 [restartedMain] INFO  o.s.b.actuate.endpoint.web.EndpointLinksResolver - Exposing 1 endpoint(s) beneath base path '/actuator'
+2026-03-16 09:41:16.554 [restartedMain] INFO  o.s.b.d.autoconfigure.OptionalLiveReloadServer - LiveReload server is running on port 35729
+2026-03-16 09:41:16.619 [restartedMain] INFO  o.s.boot.web.embedded.netty.NettyWebServer - Netty started on port 9001
+2026-03-16 09:41:16.627 [restartedMain] INFO  c.a.n.p.auth.spi.client.ClientAuthPluginManager - [ClientAuthPluginManager] Load ClientAuthService com.alibaba.nacos.client.auth.impl.NacosClientAuthServiceImpl success.
+2026-03-16 09:41:16.627 [restartedMain] INFO  c.a.n.p.auth.spi.client.ClientAuthPluginManager - [ClientAuthPluginManager] Load ClientAuthService com.alibaba.nacos.client.auth.ram.RamClientAuthServiceImpl success.
+2026-03-16 09:41:16.956 [restartedMain] INFO  c.a.cloud.nacos.registry.NacosServiceRegistry - nacos registry, DEFAULT_GROUP imp-agw 10.10.1.5:9001 register finished
+2026-03-16 09:41:17.004 [restartedMain] INFO  com.vmp.agw.VmpAgwApplication - Started VmpAgwApplication in 2.508 seconds (JVM running for 7.839)
+2026-03-16 09:41:17.009 [restartedMain] INFO  c.a.cloud.nacos.refresh.NacosContextRefresher - [Nacos Config] Listening config: dataId=vmp-agw.yaml-test.yaml, group=php
+2026-03-16 09:41:17.009 [restartedMain] INFO  c.a.cloud.nacos.refresh.NacosContextRefresher - [Nacos Config] Listening config: dataId=vmp-agw.yaml, group=php
+2026-03-16 09:41:17.009 [restartedMain] INFO  c.a.cloud.nacos.refresh.NacosContextRefresher - [Nacos Config] Listening config: dataId=vmp-agw.yaml.yaml, group=php
+2026-03-16 09:44:02.620 [boundedElastic-2] INFO  com.vmp.agw.filters.TrackingFilter - tmx-correlation-id generated in tracking filter: 0d5a1fa9-9282-474e-a46c-c899a90d0b80.
+2026-03-16 09:46:12.122 [boundedElastic-3] INFO  com.vmp.agw.filters.TrackingFilter - tmx-correlation-id generated in tracking filter: 7d461e29-0df8-4f5b-b58c-a07914e54e18.
+2026-03-16 09:46:16.929 [reactor-http-nio-2] INFO  com.vmp.agw.filters.TrackingFilter - tmx-correlation-id generated in tracking filter: dfbfe1d8-88e5-4316-9a66-538472e30788.
+2026-03-16 09:46:35.376 [reactor-http-nio-2] INFO  com.vmp.agw.filters.TrackingFilter - tmx-correlation-id generated in tracking filter: 3baff49d-3347-488f-b5e9-f85569d6810e.
+2026-03-16 09:47:26.358 [boundedElastic-4] INFO  com.vmp.agw.filters.TrackingFilter - tmx-correlation-id generated in tracking filter: 902a52b9-126a-42a7-bbf5-e0ba8629f6a4.
+2026-03-16 09:47:34.977 [reactor-http-nio-7] INFO  com.vmp.agw.filters.TrackingFilter - tmx-correlation-id generated in tracking filter: 8819c852-ebb5-4f6b-80ef-f9f16441b68a.
+2026-03-16 09:47:35.362 [reactor-http-nio-8] INFO  com.vmp.agw.filters.TrackingFilter - tmx-correlation-id generated in tracking filter: dc3d6ccc-39ae-4e14-ae35-ec42170448ac.
+2026-03-16 09:47:35.362 [reactor-http-nio-9] INFO  com.vmp.agw.filters.TrackingFilter - tmx-correlation-id generated in tracking filter: 01e51b4a-e337-49b9-abbf-06b273f5da3f.
+2026-03-16 09:47:35.362 [reactor-http-nio-7] INFO  com.vmp.agw.filters.TrackingFilter - tmx-correlation-id generated in tracking filter: 9eeaf70a-70b3-4ec3-8fcd-44d0614395cb.
+2026-03-16 09:47:35.362 [reactor-http-nio-10] INFO  com.vmp.agw.filters.TrackingFilter - tmx-correlation-id generated in tracking filter: 998ee564-e824-45eb-9d3e-1593a6f3e27d.
+2026-03-16 09:47:39.437 [reactor-http-nio-8] INFO  com.vmp.agw.filters.TrackingFilter - tmx-correlation-id generated in tracking filter: bf462cdb-07c0-4da7-9fce-401f693e16d9.
+2026-03-16 09:47:42.066 [reactor-http-nio-8] INFO  com.vmp.agw.filters.TrackingFilter - tmx-correlation-id generated in tracking filter: 4d31ed84-716a-482e-a9e1-0f20686b9035.
+2026-03-16 10:03:22.721 [boundedElastic-5] INFO  com.vmp.agw.filters.TrackingFilter - tmx-correlation-id generated in tracking filter: 2e89a39f-c047-46d4-827c-5e94ae6a7ef4.
+2026-03-16 10:03:57.031 [reactor-http-nio-11] INFO  com.vmp.agw.filters.TrackingFilter - tmx-correlation-id generated in tracking filter: 089a70f2-260c-4f4d-87fe-9a0d1201c1b1.
+2026-03-16 10:07:52.262 [boundedElastic-6] INFO  com.vmp.agw.filters.TrackingFilter - tmx-correlation-id generated in tracking filter: 698189cd-e2e7-4a70-ab86-ea3ca1faba79.
+2026-03-16 10:07:52.292 [reactor-http-nio-15] INFO  com.vmp.agw.filters.TrackingFilter - tmx-correlation-id generated in tracking filter: 8d5a5cd3-d1e6-49bb-ac6d-85efdc2244a2.
+2026-03-16 10:07:58.153 [reactor-http-nio-13] INFO  com.vmp.agw.filters.TrackingFilter - tmx-correlation-id generated in tracking filter: ecd2fff5-c216-4ef6-a3ac-b866be8cbe79.
+2026-03-16 10:07:58.476 [reactor-http-nio-13] INFO  com.vmp.agw.filters.TrackingFilter - tmx-correlation-id generated in tracking filter: 19023d9c-ab55-4be2-887d-778f025bc6a3.
+2026-03-16 10:07:58.476 [reactor-http-nio-2] INFO  com.vmp.agw.filters.TrackingFilter - tmx-correlation-id generated in tracking filter: 251f3063-8fc4-417d-a016-7c886fbf99de.
+2026-03-16 10:07:58.476 [reactor-http-nio-3] INFO  com.vmp.agw.filters.TrackingFilter - tmx-correlation-id generated in tracking filter: 2b66262e-80a2-4660-af59-94c482249b62.
+2026-03-16 10:07:58.477 [reactor-http-nio-1] INFO  com.vmp.agw.filters.TrackingFilter - tmx-correlation-id generated in tracking filter: ebb8cedc-859e-43e4-9277-a8a542a3edd3.
+2026-03-16 16:49:17.161 [SpringApplicationShutdownHook] INFO  c.a.cloud.nacos.registry.NacosServiceRegistry - De-registering from Nacos Server now...
+2026-03-16 16:49:17.179 [SpringApplicationShutdownHook] INFO  c.a.cloud.nacos.registry.NacosServiceRegistry - De-registration finished.
+2026-03-16 23:28:46.203 [restartedMain] INFO  o.s.c.b.c.PropertySourceBootstrapConfiguration - Located property source: [BootstrapPropertySource@2018705446 {name='bootstrapProperties-vmp-agw.yaml-test.yaml,php', properties={}}, BootstrapPropertySource@1584025940 {name='bootstrapProperties-vmp-agw.yaml.yaml,php', properties={}}, BootstrapPropertySource@793965741 {name='bootstrapProperties-vmp-agw.yaml,php', properties={spring.application.name=imp-agw, spring.redis.host=175.178.185.225, spring.redis.port=6779, spring.redis.password=37R4JW0q, spring.redis.database=2, server.port=9001, imp-bms-jwt.secret=go-admin, imp-bms-jwt.expire=6, imp-agent-jwt.secret=integral.jwt.gwtsssTsssshgei2xvd, imp-agent-jwt.expire=6, imp-ums-jwt.secret=imp.ums.jwt.gwtsssTsssshgei2xvd, imp-ums-jwt.expire=6}}]
+2026-03-16 23:28:46.215 [restartedMain] INFO  com.vmp.agw.VmpAgwApplication - The following 1 profile is active: "test"
+2026-03-16 23:28:46.517 [restartedMain] INFO  o.s.d.r.config.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2026-03-16 23:28:46.518 [restartedMain] INFO  o.s.d.r.config.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-03-16 23:28:46.527 [restartedMain] INFO  o.s.d.r.config.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 2 ms. Found 0 Redis repository interfaces.
+2026-03-16 23:28:46.594 [restartedMain] INFO  o.springframework.cloud.context.scope.GenericScope - BeanFactory id=6ad2c1c3-aa39-375b-8627-1003dc369fc6
+2026-03-16 23:28:46.623 [restartedMain] INFO  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'org.springframework.cloud.client.loadbalancer.reactive.LoadBalancerBeanPostProcessorAutoConfiguration' of type [org.springframework.cloud.client.loadbalancer.reactive.LoadBalancerBeanPostProcessorAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2026-03-16 23:28:46.624 [restartedMain] INFO  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'org.springframework.cloud.client.loadbalancer.reactive.LoadBalancerBeanPostProcessorAutoConfiguration$ReactorDeferringLoadBalancerFilterConfig' of type [org.springframework.cloud.client.loadbalancer.reactive.LoadBalancerBeanPostProcessorAutoConfiguration$ReactorDeferringLoadBalancerFilterConfig] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2026-03-16 23:28:46.624 [restartedMain] INFO  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'reactorDeferringLoadBalancerExchangeFilterFunction' of type [org.springframework.cloud.client.loadbalancer.reactive.DeferringLoadBalancerExchangeFilterFunction] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2026-03-16 23:28:47.057 [restartedMain] INFO  o.s.c.gateway.route.RouteDefinitionRouteLocator - Loaded RoutePredicateFactory [After]
+2026-03-16 23:28:47.057 [restartedMain] INFO  o.s.c.gateway.route.RouteDefinitionRouteLocator - Loaded RoutePredicateFactory [Before]
+2026-03-16 23:28:47.057 [restartedMain] INFO  o.s.c.gateway.route.RouteDefinitionRouteLocator - Loaded RoutePredicateFactory [Between]
+2026-03-16 23:28:47.057 [restartedMain] INFO  o.s.c.gateway.route.RouteDefinitionRouteLocator - Loaded RoutePredicateFactory [Cookie]
+2026-03-16 23:28:47.057 [restartedMain] INFO  o.s.c.gateway.route.RouteDefinitionRouteLocator - Loaded RoutePredicateFactory [Header]
+2026-03-16 23:28:47.057 [restartedMain] INFO  o.s.c.gateway.route.RouteDefinitionRouteLocator - Loaded RoutePredicateFactory [Host]
+2026-03-16 23:28:47.057 [restartedMain] INFO  o.s.c.gateway.route.RouteDefinitionRouteLocator - Loaded RoutePredicateFactory [Method]
+2026-03-16 23:28:47.057 [restartedMain] INFO  o.s.c.gateway.route.RouteDefinitionRouteLocator - Loaded RoutePredicateFactory [Path]
+2026-03-16 23:28:47.057 [restartedMain] INFO  o.s.c.gateway.route.RouteDefinitionRouteLocator - Loaded RoutePredicateFactory [Query]
+2026-03-16 23:28:47.057 [restartedMain] INFO  o.s.c.gateway.route.RouteDefinitionRouteLocator - Loaded RoutePredicateFactory [ReadBody]
+2026-03-16 23:28:47.058 [restartedMain] INFO  o.s.c.gateway.route.RouteDefinitionRouteLocator - Loaded RoutePredicateFactory [RemoteAddr]
+2026-03-16 23:28:47.058 [restartedMain] INFO  o.s.c.gateway.route.RouteDefinitionRouteLocator - Loaded RoutePredicateFactory [XForwardedRemoteAddr]
+2026-03-16 23:28:47.058 [restartedMain] INFO  o.s.c.gateway.route.RouteDefinitionRouteLocator - Loaded RoutePredicateFactory [Weight]
+2026-03-16 23:28:47.058 [restartedMain] INFO  o.s.c.gateway.route.RouteDefinitionRouteLocator - Loaded RoutePredicateFactory [CloudFoundryRouteService]
+2026-03-16 23:28:47.167 [restartedMain] INFO  o.s.b.actuate.endpoint.web.EndpointLinksResolver - Exposing 1 endpoint(s) beneath base path '/actuator'
+2026-03-16 23:28:47.295 [restartedMain] INFO  o.s.b.d.autoconfigure.OptionalLiveReloadServer - LiveReload server is running on port 35729
+2026-03-16 23:28:47.356 [restartedMain] INFO  o.s.boot.web.embedded.netty.NettyWebServer - Netty started on port 9001
+2026-03-16 23:28:47.409 [restartedMain] INFO  c.a.n.p.auth.spi.client.ClientAuthPluginManager - [ClientAuthPluginManager] Load ClientAuthService com.alibaba.nacos.client.auth.impl.NacosClientAuthServiceImpl success.
+2026-03-16 23:28:47.409 [restartedMain] INFO  c.a.n.p.auth.spi.client.ClientAuthPluginManager - [ClientAuthPluginManager] Load ClientAuthService com.alibaba.nacos.client.auth.ram.RamClientAuthServiceImpl success.
+2026-03-16 23:28:47.699 [restartedMain] INFO  c.a.cloud.nacos.registry.NacosServiceRegistry - nacos registry, DEFAULT_GROUP imp-agw 192.168.100.19:9001 register finished
+2026-03-16 23:28:47.733 [restartedMain] INFO  com.vmp.agw.VmpAgwApplication - Started VmpAgwApplication in 2.478 seconds (JVM running for 7.811)
+2026-03-16 23:28:47.737 [restartedMain] INFO  c.a.cloud.nacos.refresh.NacosContextRefresher - [Nacos Config] Listening config: dataId=vmp-agw.yaml-test.yaml, group=php
+2026-03-16 23:28:47.737 [restartedMain] INFO  c.a.cloud.nacos.refresh.NacosContextRefresher - [Nacos Config] Listening config: dataId=vmp-agw.yaml, group=php
+2026-03-16 23:28:47.737 [restartedMain] INFO  c.a.cloud.nacos.refresh.NacosContextRefresher - [Nacos Config] Listening config: dataId=vmp-agw.yaml.yaml, group=php
+2026-03-16 23:32:58.395 [boundedElastic-2] INFO  com.vmp.agw.filters.TrackingFilter - tmx-correlation-id generated in tracking filter: 1b2b911e-386a-4a6f-a031-39689a848135.
+2026-03-16 23:33:05.490 [reactor-http-nio-5] INFO  com.vmp.agw.filters.TrackingFilter - tmx-correlation-id generated in tracking filter: a3b8556e-3356-49cf-a7c0-c0aa05f795e6.
+2026-03-16 23:33:05.893 [reactor-http-nio-8] INFO  com.vmp.agw.filters.TrackingFilter - tmx-correlation-id generated in tracking filter: 660068d4-db6d-434f-82f4-cb4385f37d2e.
+2026-03-16 23:33:05.893 [reactor-http-nio-5] INFO  com.vmp.agw.filters.TrackingFilter - tmx-correlation-id generated in tracking filter: d9a281c6-c70a-4196-8954-97a427dad460.
+2026-03-16 23:33:05.893 [reactor-http-nio-6] INFO  com.vmp.agw.filters.TrackingFilter - tmx-correlation-id generated in tracking filter: c9fcfcbe-8c90-4d0f-9554-c65693b1b101.
+2026-03-16 23:33:05.894 [reactor-http-nio-7] INFO  com.vmp.agw.filters.TrackingFilter - tmx-correlation-id generated in tracking filter: a7467521-0c6a-48c4-98e3-973d12c20569.
+2026-03-16 23:33:11.954 [reactor-http-nio-8] INFO  com.vmp.agw.filters.TrackingFilter - tmx-correlation-id generated in tracking filter: a98b0e91-6f4f-4c67-bfea-cc9996757b23.
+2026-03-16 23:33:15.135 [reactor-http-nio-8] INFO  com.vmp.agw.filters.TrackingFilter - tmx-correlation-id generated in tracking filter: 27703cb6-4753-446b-ac7a-f322602b54a4.
+2026-03-16 23:55:50.329 [boundedElastic-3] INFO  com.vmp.agw.filters.TrackingFilter - tmx-correlation-id generated in tracking filter: 9b12b5e9-00fb-40f5-8d7c-7f6799ab5c9f.
+2026-03-16 23:55:50.329 [reactor-http-nio-10] INFO  com.vmp.agw.filters.TrackingFilter - tmx-correlation-id generated in tracking filter: 566d817c-ff09-49c5-8d70-b0fa0deffc36.
+2026-03-16 23:55:50.330 [boundedElastic-5] INFO  com.vmp.agw.filters.TrackingFilter - tmx-correlation-id generated in tracking filter: cb0249c4-3781-4e37-b9a9-9d87667a1bb8.
+2026-03-16 23:55:50.329 [boundedElastic-4] INFO  com.vmp.agw.filters.TrackingFilter - tmx-correlation-id generated in tracking filter: f7b1f848-b0a8-45e0-82ce-3acbafceb3b3.
+2026-03-16 23:55:52.586 [reactor-http-nio-1] INFO  com.vmp.agw.filters.TrackingFilter - tmx-correlation-id generated in tracking filter: a61fc7a4-df48-4282-841d-307998972ba0.
+2026-03-16 23:55:52.586 [reactor-http-nio-3] INFO  com.vmp.agw.filters.TrackingFilter - tmx-correlation-id generated in tracking filter: b6388395-7c52-41ee-9624-074f5731e758.
+2026-03-16 23:55:52.588 [reactor-http-nio-2] INFO  com.vmp.agw.filters.TrackingFilter - tmx-correlation-id generated in tracking filter: e1466114-5399-4e57-a9dd-5f2957d58ce7.
+2026-03-16 23:55:52.591 [reactor-http-nio-11] INFO  com.vmp.agw.filters.TrackingFilter - tmx-correlation-id generated in tracking filter: d01630bd-1c8f-4988-aa46-b583c3bc0ce4.
+2026-03-16 23:55:53.179 [reactor-http-nio-3] INFO  com.vmp.agw.filters.TrackingFilter - tmx-correlation-id generated in tracking filter: 66d5e809-941f-4a62-9047-c9d7113d04e1.
+2026-03-16 23:56:01.895 [reactor-http-nio-3] INFO  com.vmp.agw.filters.TrackingFilter - tmx-correlation-id generated in tracking filter: b3d660f9-75ab-4011-a3aa-da1e8814402d.
+2026-03-16 23:56:03.578 [reactor-http-nio-3] INFO  com.vmp.agw.filters.TrackingFilter - tmx-correlation-id generated in tracking filter: 0a8824fe-1970-4a36-b950-df9377622d21.
+2026-03-16 23:56:07.468 [reactor-http-nio-3] INFO  com.vmp.agw.filters.TrackingFilter - tmx-correlation-id generated in tracking filter: d03c168f-5a78-4b6a-825a-bb66d4ed4679.
+2026-03-16 23:57:17.415 [boundedElastic-5] INFO  com.vmp.agw.filters.TrackingFilter - tmx-correlation-id generated in tracking filter: d4f24ef4-6795-4556-a8d7-e2d03db1c0e3.
