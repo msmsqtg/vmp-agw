@@ -71,36 +71,14 @@ public class AuthFilter implements GlobalFilter, Ordered {
                             "/vmp-ums/getInvitationConfig"
                     );
                     if(StringUtils.isNotInListStream(uri,list)){
-                        List<String> agent = Arrays.asList("/vmp-oms/team/up/agent/leader/list",
-                                "/vmp-oms/team/up/agent/leader/detail",
-                                "/vmp-oms/team/purchase/agent/order/product/list",
-                                "/vmp-oms/team/purchase/agent/order/product/info",
-                                "/vmp-oms/agent/sign/in/info",
-                                "/vmp-oms/agent/sign/in/list",
-                                "/vmp-oms/org/sign/in/list",
-                                "/vmp-oms/org/sign/in/info",
-                                "/vmp-oms/leader/sign/in/list");
                         Claims tokenParams;
-                        if(StringUtils.isNotInListStream(uri,agent)){
-                            String token = getToken(exchange);
-                            logger.info("路由1:{},token{}",uri,token);
-                            tokenParams = impUmsJwtUtil.parseToken(token);
-                            String activityUserId = String.valueOf(tokenParams.get("activityUserId"));
-                            String openid = (String) tokenParams.get("openid");
-                            filterUtils.setUserId(exchange,activityUserId);
-                            filterUtils.setRequestHeader(exchange,"openid",openid);
-                        }else{
-                            ServerHttpRequest req = exchange.getRequest();
-                            String token = req.getHeaders().getFirst("cookieid");
-                            logger.info("路由2:{},token{}",uri,token);
-                            tokenParams = impAgentJwtUtil.parseToken(token);
-                            String uid = String.valueOf(tokenParams.get("uid"));
-                            String openid = (String) tokenParams.get("source_user_id");
-                            String agentId = String.valueOf(tokenParams.get("agent_id"));
-                            filterUtils.setUserId(exchange,uid);
-                            filterUtils.setRequestHeader(exchange,"openid",openid);
-                            filterUtils.setRequestHeader(exchange,"agentId",agentId);
-                        }
+                        String token = getToken(exchange);
+                        logger.info("路由1:{},token{}",uri,token);
+                        tokenParams = impUmsJwtUtil.parseToken(token);
+                        String activityUserId = String.valueOf(tokenParams.get("activityUserId"));
+                        String openid = (String) tokenParams.get("openid");
+                        filterUtils.setUserId(exchange,activityUserId);
+                        filterUtils.setRequestHeader(exchange,"openid",openid);
                     } else if(StringUtils.isInList(uri, optionalAuthList)){
                         // 对于可选接口，如果有token则解析，没有则放行
                         try {
